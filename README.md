@@ -1,2 +1,2 @@
-# my-project-first
+# example-project
 This is my first project
